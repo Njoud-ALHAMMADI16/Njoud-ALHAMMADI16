@@ -28,6 +28,6 @@ SQL · Python (pandas, NumPy, Matplotlib) · Excel · Power BI · Power Query
 ### 🌱 Right now
 
 - Studying for a diploma in data analysis (expected 2027)
-- Looking for a co-op placement or an entry-level data analyst role in Saudi Arabia
+- Looking for a co-op internship or an entry-level data analyst role in Saudi Arabia
 
 📫 Say hi on [LinkedIn](https://www.linkedin.com/in/njoud-s-alhammadi/).
