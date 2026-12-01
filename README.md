@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Njoud
 
-<!--
-**Njoud-ALHAMMADI16/Njoud-ALHAMMADI16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I used to be a special education teacher, and my favorite part of the job turned out to be the spreadsheets: tracking each student's progress and figuring out what the numbers were telling me. So now I'm studying data analysis and doing that on purpose.
 
-Here are some ideas to get you started:
+These days I work in customer service by day and build dashboards by night. I like taking official Saudi data that nobody reads past page 3 and turning it into something you can understand in 10 seconds.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I've built
+
+- **[Weekly POS Spending Dashboard](https://github.com/Njoud-ALHAMMADI16/saudi-pos-weekly-spending-dashboard)** (SAMA data)
+  People in Saudi spent 15.9% more in the last week of November. They didn't shop more often, they just spent more each time.
+- **[Disability & Rehabilitation Access Dashboard](https://github.com/Njoud-ALHAMMADI16/saudi-disability-education-dashboard)** (GASTAT data)
+  8 out of 10 people with disabilities aren't enrolled in rehab centers, and most of the time it's because the center is too far or doesn't exist.
+
+### What I work with
+
+SQL · Python (pandas, NumPy, Matplotlib) · Excel · Power BI · Power Query
+
+### Right now
+
+- Studying for a diploma in data analysis (expected 2027)
+- Looking for a co-op placement or an entry-level data analyst role in Saudi Arabia
+
+Say hi on [LinkedIn](https://www.linkedin.com/in/njoud-s-alhammadi/).
