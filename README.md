@@ -6,9 +6,9 @@ These days I work in customer service by day and build dashboards by night. I li
 
 ### Things I've built
 
-- **[Weekly POS Spending Dashboard](https://github.com/Njoud-ALHAMMADI16/saudi-pos-weekly-spending-dashboard)** (SAMA data)
+- **[Weekly POS Spending Dashboard](https://github.com/Njoud-ALHAMMADI16/saudi-pos-weekly-spending-dashboard)** (SAMA data)<br>
   People in Saudi spent 15.9% more in the last week of November. They didn't shop more often, they just spent more each time.
-- **[Disability & Rehabilitation Access Dashboard](https://github.com/Njoud-ALHAMMADI16/saudi-disability-education-dashboard)** (GASTAT data)
+- **[Disability & Rehabilitation Access Dashboard](https://github.com/Njoud-ALHAMMADI16/saudi-disability-education-dashboard)** (GASTAT data)<br>
   8 out of 10 people with disabilities aren't enrolled in rehab centers, and most of the time it's because the center is too far or doesn't exist.
 
 ### What I work with
